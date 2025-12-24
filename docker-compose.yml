@@ -1,0 +1,21 @@
+version: "3.9"
+
+services:
+  face-recognition-app:
+    build: .
+    ports:
+      - "5003:5000"
+    volumes:
+      - ./uploads:/app/uploads
+      - ./static:/app/static
+      - ./templates:/app/templates
+      - ./models:/app/models
+      - ./logs:/app/logs
+      - ./known_faces:/app/known_faces
+      - ./deepface_weights:/root/.deepface/weights
+    environment:
+        - FLASK_ENV=development
+        - PYTHONPATH=/app
+        - ENABLE_DEEPFACE=true
+    command: flask run --host=0.0.0.0 --port=5000
+    restart: unless-stopped

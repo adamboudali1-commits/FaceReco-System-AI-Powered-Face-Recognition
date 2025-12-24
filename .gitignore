@@ -1,0 +1,93 @@
+# Fichiers Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Environnements virtuels
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Fichiers de logs
+*.log
+logs/
+*.log.*
+
+# Fichiers temporaires
+*.tmp
+*.temp
+.cache/
+.pytest_cache/
+
+# Fichiers uploadés et données
+uploads/*
+!uploads/.gitkeep
+known_faces/*
+!known_faces/.gitkeep
+models/*
+!models/.gitkeep
+deepface_weights/*
+!deepface_weights/.gitkeep
+
+# Fichiers système
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Docker
+.dockerignore
+
+# Fichiers de configuration sensibles
+config.ini
+*.key
+*.pem
+*.crt
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Base de données
+*.db
+*.sqlite
+*.sqlite3
+
+# Fichiers de sauvegarde
+*.bak
+*.backup
+
+# Fichiers temporaires de test
+test_images/
+temp_images/
